@@ -14,7 +14,6 @@ Windows 10, DHO Navigator 2.2.3에서 기본 좌표 인식을 확인했습니다
 ## 실행 파일 검토용 자료
 
 - [reader.cs 전체 소스](Reader.cs)
-- [1.0.2-fix 전체 소스와 빌드 안내](SurveyShift-1.0.2-fix-source.zip) — Reader.cs, BUILD.txt, 모듈 설정, 백그라운드 서비스와 패널 코드 포함
 - 모듈 내부 경로는 `runtime/sidecars/reader/reader.cs`입니다.
 
 판독기는 네비가 지정한 게임 창의 측량 숫자를 픽셀 패턴과 비교합니다. 자동 모드에서는 가로 −1, 0, +1, +2픽셀을 검사합니다. 인식한 좌표를 표준 입출력으로 네비에 전달하고, 측량 숫자와 항해 일수 위에 보정한 이미지를 작은 창으로 표시합니다. 게임 창 자체의 위치는 바꾸지 않습니다.
@@ -29,7 +28,7 @@ Windows x64에서 소스 폴더를 열고 명령 프롬프트에서 실행합니
 %windir%\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /platform:x64 /r:System.Web.Extensions.dll /out:reader.exe Reader.cs
 ~~~
 
-모듈 전체를 패키징하려면 소스 ZIP의 BUILD.txt를 참고하세요. 배포본 reader.exe의 SHA-256은 아래와 같습니다. 컴파일 시각과 빌드 식별자에 따라 재빌드 결과는 달라질 수 있습니다.
+모듈 전체를 패키징하려면 [BUILD.txt](BUILD.txt)를 참고하세요. 배포본 reader.exe의 SHA-256은 아래와 같습니다. 컴파일 시각과 빌드 식별자에 따라 재빌드 결과는 달라질 수 있습니다.
 
 ~~~text
 b02ecc1da269b96e609eb25d415ccbac46e69ea0957cefefbb7632d640660a98
