@@ -1,0 +1,9 @@
+SurveyShift 1.0.2-fix | Windows x64
+Original reader.exe SHA256 b02ecc1da269b96e609eb25d415ccbac46e69ea0957cefefbb7632d640660a98
+Build in cmd.exe from extracted directory with .NET Framework 4.x
+mkdir shift\runtime\sidecars\reader
+%windir%\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /platform:x64 /r:System.Web.Extensions.dll /out:shift\runtime\sidecars\reader\reader.exe Reader.cs
+With DHO module node tools:
+node dho-module-node-tools\tools\build-module.mjs shift SurveyShift-1.0.2-fix.dho-module
+node dho-module-node-tools\tools\verify-module.mjs SurveyShift-1.0.2-fix.dho-module
+Compiler timestamps and build IDs can change the rebuilt binary hash.
